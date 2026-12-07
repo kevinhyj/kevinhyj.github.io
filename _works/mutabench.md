@@ -1,16 +1,26 @@
 ---
 title: "MutaBench"
-subtitle: "Long-horizon evaluation of scientific agents with lab-in-the-loop feedback."
-kind: "Long-horizon Evaluation / Lab-in-the-Loop"
+subtitle: "General-purpose language models predict variant effects across molecular systems."
+kind: "Scientific Reasoning / Biomolecular Evaluation"
 year: "2026"
-status: "In progress"
+role: "Co-first author"
+status: "Nature Biotechnology (Submitted)"
 order: 9
 tags:
-  - Long-horizon evaluation
-  - Scientific agents
-  - Lab-in-the-loop
+  - Variant-effect prediction
+  - Large language models
+  - Experimental feedback
+links:
+  - label: "Paper (arXiv)"
+    url: "https://arxiv.org/abs/2612.07874"
 ---
 
-MutaBench evaluates scientific agents on long-horizon tasks that require iterative decisions and feedback. It focuses on how agents use evidence and adapt across multiple rounds of a scientific workflow.
+MutaBench benchmarks general-purpose language models on variant-effect and molecular property prediction across proteins, RNA, small molecules, and biomolecular complexes. It evaluates zero-shot prediction, few-shot prediction with experimental measurements, and candidate selection over multiple rounds of feedback.
 
-The project connects long-horizon task evaluation with lab-in-the-loop workflows, studying how experimental feedback informs subsequent decisions.
+## Findings
+
+General-purpose language models matched or outperformed the specialized models evaluated in the study across multiple benchmarks. The paper also examines how biological knowledge and reasoning contribute to these predictions and how models use measurements from earlier rounds to select subsequent candidates in retrospective evaluations.
+
+## My Role
+
+I built the benchmark to test how general-purpose language models make predictions and use experimental feedback across molecular systems. I am the first-listed co-first author.

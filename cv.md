@@ -119,18 +119,21 @@ description: "Academic CV of Yanjie Huang (黄䶮杰), a Shanghai Jiao Tong Univ
           <div><h3>EVA: A Long-Context Generative Foundation Model Deciphers RNA Design Principles</h3><p><strong>Yanjie Huang*</strong>, Guang Lv*, …, Yi Yang†, Shuangjia Zheng† · <em>Nature Machine Intelligence</em> (Accepted, Spotlight, Top 10%) · 2026</p><div class="resource-links"><a href="https://www.biorxiv.org/content/10.64898/2026.03.17.712398v2" target="_blank" rel="noopener">Preprint</a> <a href="{{ '/work/eva/' | relative_url }}">Project page</a></div></div>
         </article>
         <article class="cv-publication"><span class="cv-publication-index">03</span>
-          <div><h3>PhaseFlow: A Unified Model for Multi-scale Biomolecular Condensates Understanding and Design</h3><p>Yi Zhu*, <strong>Yanjie Huang*</strong>, …, Shuangjia Zheng†, Yi Lin† · <em>Nature</em> (Under Review) · 2026</p><div class="resource-links"><a href="{{ '/work/phaseflow/' | relative_url }}">Project page</a></div></div>
+          <div><h3>MutaBench: General-purpose language models predict variant effects across molecular systems</h3><p><strong>Yanjie Huang*</strong>, Mengyan Chen*, Yunpeng Xia*, Antonia Panescu*, Yueyang Tang, Junxi Wang, Yi Zhu, Xi Chen, Xuefeng Liu, Li Erran Li, Shuangjia Zheng†, and Rex Ying† · <em>Nature Biotechnology</em> (Submitted) · 2026</p><div class="resource-links"><a href="https://arxiv.org/abs/2612.07874" target="_blank" rel="noopener">Preprint</a> <a href="{{ '/work/mutabench/' | relative_url }}">Project page</a></div></div>
         </article>
         <article class="cv-publication"><span class="cv-publication-index">04</span>
-          <div><h3>Energy-Adaptive Elastic Equivariant Transformer-SSM for Noise-Robust Protein Structure Representation</h3><p>Zhongyue Zhang, Runze Ma, <strong>Yanjie Huang</strong>, Shuangjia Zheng† · NeurIPS 2026 (Accepted)</p><div class="resource-links"><a href="https://arxiv.org/abs/2503.16996" target="_blank" rel="noopener">Preprint</a></div></div>
+          <div><h3>PhaseFlow: A Unified Model for Multi-scale Biomolecular Condensates Understanding and Design</h3><p>Yi Zhu*, <strong>Yanjie Huang*</strong>, …, Shuangjia Zheng†, Yi Lin† · <em>Nature</em> (Under Review) · 2026</p><div class="resource-links"><a href="{{ '/work/phaseflow/' | relative_url }}">Project page</a></div></div>
         </article>
         <article class="cv-publication"><span class="cv-publication-index">05</span>
-          <div><h3>ProteoCraft: Proposal-Verification Search for Protein Design with Diffusion Structure Predictors</h3><p>F. Wu*, H. Lin*, B. Duan*, <strong>Yanjie Huang*</strong>, Y. Li*, …, Jure Leskovec†, Yejin Choi† · ICLR 2027 (Under Review)</p><div class="resource-links"><a href="{{ '/work/proteocraft/' | relative_url }}">Project page</a></div></div>
+          <div><h3>Energy-Adaptive Elastic Equivariant Transformer-SSM for Noise-Robust Protein Structure Representation</h3><p>Zhongyue Zhang, Runze Ma, <strong>Yanjie Huang</strong>, Shuangjia Zheng† · NeurIPS 2026 (Accepted)</p><div class="resource-links"><a href="https://arxiv.org/abs/2503.16996" target="_blank" rel="noopener">Preprint</a></div></div>
         </article>
         <article class="cv-publication"><span class="cv-publication-index">06</span>
-          <div><h3>Capturing Natural Evolution in RNA Design for in Vivo Functionality via Genomic Foundational Models</h3><p><strong>Yanjie Huang*</strong>, B. Zhang*, …, Yi Yang†, Shuangjia Zheng† · <em>Communications Biology</em> (Under Review) · 2025</p><div class="resource-links"><a href="https://doi.org/10.1101/2025.04.08.647793" target="_blank" rel="noopener">Preprint</a> <a href="{{ '/work/rillie/' | relative_url }}">Project page</a></div></div>
+          <div><h3>ProteoCraft: Proposal-Verification Search for Protein Design with Diffusion Structure Predictors</h3><p>F. Wu*, H. Lin*, B. Duan*, <strong>Yanjie Huang*</strong>, Y. Li*, …, Jure Leskovec†, Yejin Choi† · ICLR 2027 (Under Review)</p><div class="resource-links"><a href="{{ '/work/proteocraft/' | relative_url }}">Project page</a></div></div>
         </article>
         <article class="cv-publication"><span class="cv-publication-index">07</span>
+          <div><h3>Capturing Natural Evolution in RNA Design for in Vivo Functionality via Genomic Foundational Models</h3><p><strong>Yanjie Huang*</strong>, B. Zhang*, …, Yi Yang†, Shuangjia Zheng† · <em>Communications Biology</em> (Under Review) · 2025</p><div class="resource-links"><a href="https://doi.org/10.1101/2025.04.08.647793" target="_blank" rel="noopener">Preprint</a> <a href="{{ '/work/rillie/' | relative_url }}">Project page</a></div></div>
+        </article>
+        <article class="cv-publication"><span class="cv-publication-index">08</span>
           <div><h3>What Matters in RL for Diffusion Models? The Dominant Role of Noise</h3><p>Da Xing, Haokai Zhao, Yanchao Li, Hanqun Cao, <strong>Yanjie Huang</strong>, …, Yejin Choi†, Fang Wu† · ICLR 2027 (Under Review)</p><div class="resource-links"><a href="{{ '/work/rl-diffusion/' | relative_url }}">Project page</a></div></div>
         </article>
 

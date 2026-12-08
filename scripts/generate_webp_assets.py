@@ -12,6 +12,7 @@ PHOTO_ROOTS = (
 )
 CARD_IMAGES = (
     ROOT / "assets/works/eva/cover.png",
+    ROOT / "assets/works/mutabench/zero-shot-prediction.png",
     ROOT / "assets/works/phaseflow/cover.png",
     ROOT / "assets/works/proteo-r1-r2/cover-card.png",
     ROOT / "assets/works/proteocraft/method-overview-cover.png",

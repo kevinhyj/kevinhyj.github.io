@@ -327,6 +327,7 @@ img {
   font-size: clamp(9rem, 16vw, 14rem);
 }
 
+.project-card-mutabench img,
 .project-card-proteocraft img {
   background: var(--surface);
   object-fit: contain;

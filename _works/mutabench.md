@@ -6,6 +6,7 @@ year: "2026"
 role: "Co-first author"
 status: "Nature Biotechnology (Submitted)"
 order: 9
+image: "/assets/works/mutabench/zero-shot-prediction.png"
 tags:
   - Variant-effect prediction
   - Large language models

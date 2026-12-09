@@ -1,7 +1,7 @@
 ---
 title: "MutaBench"
 subtitle: "General-purpose language models predict variant effects across molecular systems."
-kind: "Scientific Reasoning / Biomolecular Evaluation"
+kind: "Benchmark"
 year: "2026"
 role: "Co-first author"
 status: "Nature Biotechnology (Submitted)"

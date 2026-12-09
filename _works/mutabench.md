@@ -8,9 +8,7 @@ status: "Nature Biotechnology (Submitted)"
 order: 9
 image: "/assets/works/mutabench/zero-shot-prediction.png"
 tags:
-  - Variant-effect prediction
-  - Large language models
-  - Experimental feedback
+  - Benchmark
 links:
   - label: "Paper (arXiv)"
     url: "https://arxiv.org/abs/2612.07874"

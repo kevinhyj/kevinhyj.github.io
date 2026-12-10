@@ -30,6 +30,10 @@ General-purpose language models matched or outperformed the specialized models e
 
 I built the benchmark to test how general-purpose language models make predictions and use experimental feedback across molecular systems. I am the first-listed co-first author.
 
+## Reproducible Evaluation
+
+MutaBench includes the model-agnostic `mutabench` CLI (supporting OpenAI-compatible LLMs, custom Python BioFMs, and the 20-assay `MutaBench-Core` split), containerized Docker and Harbor sandbox exports (`mutabench export-harbor`), and open PR-based community leaderboard submissions.
+
 ## Citation
 
 Huang, Y. et al. General-purpose language models predict variant effects across molecular systems. arXiv:2612.07874 (2026).

@@ -32,7 +32,7 @@ I built the benchmark to test how general-purpose language models make predictio
 
 ## Reproducible Evaluation
 
-MutaBench includes the model-agnostic `mutabench` CLI (supporting OpenAI-compatible LLMs, custom Python BioFMs, and the 20-assay `MutaBench-Core` split), containerized Docker and Harbor sandbox exports (`mutabench export-harbor`), and open PR-based community leaderboard submissions.
+MutaBench includes the model-agnostic `mutabench` CLI (supporting OpenAI-compatible LLMs, custom Python BioFMs, and the 40-assay calibrated `MutaBench-Core` split), containerized Docker and Harbor sandbox exports (`mutabench export-harbor`), and open PR-based community leaderboard submissions.
 
 ## Citation
 

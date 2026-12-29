@@ -44,12 +44,19 @@ description: "Academic CV of Yanjie Huang (黄䶮杰), a Shanghai Jiao Tong Univ
         </article>
         <article class="cv-entry cv-entry-featured">
           <div class="cv-entry-head"><div class="cv-institution"><img class="cv-institution-logo" src="{{ '/assets/shared/logos/stanford.webp' | relative_url }}" alt="Stanford University logo"><div><h3>Stanford University</h3><p class="cv-role">Research Assistant</p></div></div></div>
-          <p>Advisors: <strong>Prof. Yejin Choi</strong>, <strong>Prof. Jure Leskovec</strong>, and <strong>Dr. Fang Wu</strong>.</p>
+          <p>Advisors: <strong>Prof. Yejin Choi</strong> and <strong>Prof. Jure Leskovec</strong>.</p>
           <ul class="cv-list">
             <li><strong>Recursive Self-Improvement for ML Research and Engineering · Ongoing.</strong> Implementing and empirically evaluating recursive self-improvement approaches for kernel optimization and ML algorithm development.</li>
             <li><strong>UniEvo-VL · May – Sep 2026 · Co-first author.</strong> Built the initial distributed OPSD pipeline, integrating on-policy sampling, critique-conditioned teacher feedback, LoRA updates, and evaluation; implemented ablations over noise, prompts, seeds, denoising steps, and teacher dynamics. The framework improved Qwen-Image-2512 from 0.747 to 0.808 on GenEval and from 32.97 to 35.53 on GenEval2 Soft-TIFA.</li>
             <li><strong>Proteo-R2 · May 2026 – Present.</strong> Built pipelines to generate, filter, and standardize reasoning traces for text-molecule alignment, mid-training, and joint training; trained residue- and atom-level reasoning models for controllable molecular design.</li>
             <li><strong>ProteoCraft · Mar – May 2026 · Co-first author.</strong> Built reproducible benchmarks across search strategies and diffusion- and hallucination-based baselines for binder and TCR design. Contributed architecture, template and domain redesign, and Monte Carlo Tree Search; reduced memory usage by 40%.</li>
+          </ul>
+        </article>
+        <article class="cv-entry">
+          <div class="cv-entry-head"><div class="cv-institution"><img class="cv-institution-logo" src="{{ '/assets/shared/logos/yale.svg' | relative_url }}" alt="Yale University logo"><div><h3>Yale University</h3><p class="cv-role">Research Collaboration · Department of Computer Science</p></div></div></div>
+          <p>Advisor: Prof. Rex Ying.</p>
+          <ul class="cv-list">
+            <li><strong>MutaBench · Aug – Nov 2026 · Co-first author.</strong> Co-developed MutaBench to evaluate how well LLMs predict variant effects across molecular systems, testing whether models can use experimental feedback from earlier rounds to select better candidates in later rounds. Researchers at Kimi, Qwen, and StepFun have been following MutaBench.</li>
           </ul>
         </article>
         <article class="cv-entry">
@@ -73,13 +80,6 @@ description: "Academic CV of Yanjie Huang (黄䶮杰), a Shanghai Jiao Tong Univ
             <li><strong>EVA · Jul 2025 – Mar 2026.</strong> Developed MoE architectures with MegaBlocks and the first pretraining and mid-training code, achieving 30% lower perplexity than the dense baseline; co-curated and released OpenRNA v1 across more than 15 RNA types. Used sparse autoencoders to identify structure/function features (Spearman &gt; 0.9) and steer generation. The best designed aptamers improved fluorescence and binding affinity by 2x over the positive control.</li>
             <li><strong>Non-canonical amino acid design · May 2025 – Jul 2026.</strong> Used experimental data for DPO-based few-shot learning, improving enrichment of high-fitness proteins by 30%; built BoltzGen, Boltz2, and AlphaFold generator-predictor pipelines, yielding 2 successful designs and 14x activity improvement.</li>
             <li><strong>RNA evolution · Jul 2024 – Mar 2025.</strong> Combined inverse-folding and language-model approaches for RNA design and fitness benchmarking, achieving 2.6x in vivo fluorescence improvement for multiple variants.</li>
-          </ul>
-        </article>
-        <article class="cv-entry">
-          <div class="cv-entry-head"><div class="cv-institution"><div><h3>Massachusetts Institute of Technology</h3><p class="cv-role">Research Assistant</p></div></div></div>
-          <p>Advisor: Dr. Jack Xiaoyu Chen.</p>
-          <ul class="cv-list">
-            <li><strong>SynthArchitect · Mar – May 2025.</strong> Built an agent integrating 20+ tools, including Golden Gate and DNA Cauldron, for automated plasmid engineering and laboratory workflows.</li>
           </ul>
         </article>
       </div>

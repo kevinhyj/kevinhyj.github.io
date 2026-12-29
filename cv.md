@@ -53,7 +53,7 @@ description: "Academic CV of Yanjie Huang (黄䶮杰), a Shanghai Jiao Tong Univ
           </ul>
         </article>
         <article class="cv-entry">
-          <div class="cv-entry-head"><div class="cv-institution"><img class="cv-institution-logo" src="{{ '/assets/shared/logos/yale.svg' | relative_url }}" alt="Yale University logo"><div><h3>Yale University</h3><p class="cv-role">Research Collaboration · Department of Computer Science</p></div></div></div>
+          <div class="cv-entry-head"><div class="cv-institution"><img class="cv-institution-logo" src="{{ '/assets/shared/logos/yale.svg' | relative_url }}" alt="Yale University logo"><div><h3>Yale University</h3><p class="cv-role">Research Assistant · Department of Computer Science</p></div></div></div>
           <p>Advisor: Prof. Rex Ying.</p>
           <ul class="cv-list">
             <li><strong>MutaBench · Aug – Nov 2026 · Co-first author.</strong> Co-developed MutaBench to evaluate how well LLMs predict variant effects across molecular systems, testing whether models can use experimental feedback from earlier rounds to select better candidates in later rounds. Researchers at Kimi, Qwen, and StepFun have been following MutaBench.</li>
